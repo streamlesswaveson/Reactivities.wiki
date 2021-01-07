@@ -1,2 +1,2 @@
 * [Home](/streamlesswaveson/Reactivities/wiki)
-** [Lesser page](/streamlesswaveson/Reactivities/wiki/Another-page
+  * [Lesser page](/streamlesswaveson/Reactivities/wiki/Another-page)
