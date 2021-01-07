@@ -25,3 +25,5 @@ class Foo {
 ```
 
 Committed elsewhere
+
+On separate branch
