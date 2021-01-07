@@ -22,3 +22,6 @@ class Foo {
    return 'implement me'
  } 
 }
+```
+
+Committed elsewhere
