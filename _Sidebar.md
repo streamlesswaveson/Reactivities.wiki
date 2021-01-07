@@ -1,1 +1,2 @@
-This is a custom sidebar
+* [Home](/streamlesswaveson/Reactivities/wiki)
+** [Lesser page](/streamlesswaveson/Reactivities/wiki/Another-page
