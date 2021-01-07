@@ -1,5 +1,7 @@
 Welcome to the Reactivities wiki!
 
+Go to the (good stuff)[#really-interesting-stuff-follows]
+
 # Kicking the tires
 
 * Here
